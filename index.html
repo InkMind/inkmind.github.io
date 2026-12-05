@@ -670,6 +670,53 @@
                 View Investigation →
             </a>
         </div>
+<!-- LAB 06 PROJECT CARD -->
+<div class="project">
+    <h3>Windows Privileged Group Membership Investigation</h3>
+
+    <p>
+        Investigation of controlled Windows local group membership
+        changes using Windows Security Event Logs and Wazuh SIEM.
+    </p>
+
+    <div class="project-details">
+        <p>
+            <strong>Objective:</strong>
+            Investigate local security group modifications and
+            evaluate the detection of privileged group membership changes.
+        </p>
+
+        <p>
+            <strong>Tools:</strong>
+            Wazuh SIEM, Windows Event Viewer, PowerShell
+            and Windows Local Users and Groups.
+        </p>
+
+        <p>
+            <strong>Activities:</strong>
+            Establish group membership baselines, analyse Windows
+            Event IDs 4732 and 4733, correlate Wazuh alerts,
+            compare detection severity and document findings.
+        </p>
+
+        <p>
+            <strong>Windows Event IDs:</strong>
+            4732 – Member Added |
+            4733 – Member Removed.
+        </p>
+
+        <p>
+            <strong>Classification:</strong>
+            Benign – Authorized Controlled Lab Activity.
+        </p>
+    </div>
+
+    <a href="https://github.com/InkMind/SOC-Windows-Privilege-Group-Investigation"
+       target="_blank"
+       rel="noopener noreferrer">
+        View Investigation →
+    </a>
+</div>
         
     </div>
 </section>
