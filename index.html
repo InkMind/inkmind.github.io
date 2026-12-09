@@ -751,6 +751,59 @@
             <li>Security Operations</li>
             <li>Security Program Management</li>
         </ul>
+
+        
+<!-- LAB 07 PROJECT CARD -->
+<div class="project">
+    <h3>Windows sdbinst.exe Application Compatibility Investigation</h3>
+
+    <p>
+        Evidence-based investigation of repeated Windows Application
+        Compatibility Database Installer activity detected by Wazuh SIEM.
+    </p>
+
+    <div class="project-details">
+        <p>
+            <strong>Objective:</strong>
+            Investigate repeated sdbinst.exe executions, examine
+            process lineage, verify executable integrity and
+            assess the activity's security implications.
+        </p>
+
+        <p>
+            <strong>Tools:</strong>
+            Wazuh SIEM, Sysmon, Windows Event Viewer,
+            PowerShell and VirusTotal.
+        </p>
+
+        <p>
+            <strong>Activities:</strong>
+            Analyse Sysmon process creation events, investigate
+            parent-child process relationships, verify Microsoft
+            digital signatures and SHA256 hashes, examine
+            Program Compatibility Assistant services, custom
+            compatibility databases and scheduled tasks.
+        </p>
+
+        <p>
+            <strong>MITRE ATT&CK:</strong>
+            T1546.011 – Application Shimming
+            (detection mapping; malicious shimming not confirmed).
+        </p>
+
+        <p>
+            <strong>Classification:</strong>
+            Inconclusive – Further Validation Required.
+        </p>
+    </div>
+
+    <a href="https://github.com/InkMind/SOC-sdbinst-Application-Compatibility-Investigation"
+       target="_blank"
+       rel="noopener noreferrer">
+        View Investigation →
+    </a>
+</div>
+
     </div>
 </section>
 
